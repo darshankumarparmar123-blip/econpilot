@@ -1,102 +1,146 @@
 
-# EconPilot
+# 📊 EconPilot
 
-![Status](https://img.shields.io/badge/Status-Early%20Development-orange)
+![Status](https://img.shields.io/badge/Status-Live-brightgreen)
+![Version](https://img.shields.io/badge/Version-0.1.0-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
-![Python](https://img.shields.io/badge/Python-Planned-blue)
-![R](https://img.shields.io/badge/R-Planned-blue)
-![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 
-An open-source economic data analysis and educational toolkit designed to make economics, econometrics, and data science more accessible..
+An open-source economic intelligence toolkit that makes
+economic data analysis accessible to students, researchers,
+and educators.
 
-## About the Project
+[![Launch EconPilot](https://img.shields.io/badge/Launch-Live%20Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://econpilot-2mme2urrsztah9xmfsptor.streamlit.app/)
 
-EconPilot is a student-led open-source initiative that aims to bridge the gap between economic theory and practical data analysis.
+## Dashboard Preview
 
-Economic datasets can be difficult to access, clean, visualize, and interpret, especially for students with limited programming experience. EconPilot aims to simplify this process through beginner-friendly tools, reproducible workflows, educational notebooks, and eventually AI-assisted analysis.
+![EconPilot Dashboard](dashboard.png)
 
-The project will initially focus on Pakistan and other developing economies, with plans to expand its global coverage.
+## About EconPilot
 
-## Project Objectives
+EconPilot is a student-led open-source project designed to
+bridge the gap between economic theory and practical data
+analysis.
 
-- Make public economic data easier to access and analyze.
-- Develop beginner-friendly economic visualization tools.
-- Provide practical econometrics examples using Python and R.
-- Promote reproducible economic research.
-- Explore responsible AI-assisted economic analysis.
-- Build an accessible open-source educational resource.
+It simplifies the process of collecting, cleaning,
+visualizing, and downloading economic data without
+requiring users to have programming experience.
 
-## Planned Features
+The project has a particular interest in developing
+economies and accessible economics education.
 
-- [ ] World Bank economic data integration
-- [ ] Automated data cleaning and preprocessing
-- [ ] Interactive economic dashboards
-- [ ] Cross-country economic comparisons
-- [ ] Regression and econometric analysis tools
-- [ ] Python and R educational notebooks
-- [ ] AI-assisted interpretation of economic results
-- [ ] Documentation and automated testing
+## Current Features
 
-## Planned Technology Stack
+- Live World Bank API integration
+- Support for 10 countries
+- GDP growth, inflation, and unemployment analysis
+- Historical data from 2000 to 2024, where available
+- Interactive country and indicator selection
+- Custom year range filtering
+- Automatic missing-value removal
+- Summary statistics
+- Economic trend visualization
+- Downloadable CSV datasets
+- Free publicly accessible web dashboard
+
+## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Python | Data processing and analysis |
-| Pandas | Data manipulation |
-| NumPy | Numerical computations |
-| Plotly | Interactive visualizations |
-| Streamlit | Web-based dashboard |
-| Statsmodels | Econometric analysis |
-| R | Statistical analysis |
-| Jupyter | Educational notebooks |
-| World Bank API | Public economic data |
+| Python | Application logic |
+| Pandas | Data processing |
+| Streamlit | Interactive web application |
+| World Bank API | Economic data |
+| GitHub | Version control and collaboration |
+
+## Getting Started
+
+### Online
+
+Access the application directly:
+
+https://econpilot-2mme2urrsztah9xmfsptor.streamlit.app/
+
+No installation or programming knowledge is required.
+
+### Local Installation
+
+Clone the repository:
+
+    git clone https://github.com/darshankumarparmar123-blip/econpilot.git
+
+Navigate into the project:
+
+    cd econpilot
+
+Install dependencies:
+
+    python -m pip install -r requirements.txt
+
+Launch the dashboard:
+
+    python -m streamlit run app.py
+
+## Project Structure
+
+    econpilot/
+    ├── app.py
+    ├── world_bank.py
+    ├── requirements.txt
+    ├── dashboard.png
+    ├── README.md
+    ├── LICENSE
+    └── .gitignore
 
 ## Development Roadmap
 
-| Version | Milestone | Status |
-|---|---|---|
-| v0.1 | Economic data collection and cleaning | Planned |
-| v0.2 | Interactive visualization dashboard | Planned |
-| v0.3 | Econometric analysis tools | Planned |
-| v0.4 | Educational notebooks and guides | Planned |
-| v0.5 | AI-assisted economic interpretation | Planned |
-| v1.0 | Tested and documented public release | Planned |
+- [x] World Bank data integration
+- [x] Economic data preprocessing
+- [x] Interactive dashboard
+- [x] Summary statistics
+- [x] CSV dataset export
+- [x] Public application deployment
+- [ ] Cross-country comparative analysis
+- [ ] Correlation and regression analysis
+- [ ] Python and R educational notebooks
+- [ ] AI-assisted economic interpretation
+- [ ] Automated testing
+- [ ] Expanded country and indicator coverage
 
-## Data Sources
+## Data Source
 
-EconPilot intends to use publicly accessible economic datasets from reliable institutions, including:
+Economic data is retrieved from the World Bank Open Data API.
 
-- [World Bank Open Data](https://data.worldbank.org/)
-- [International Monetary Fund](https://www.imf.org/en/Data)
-- [State Bank of Pakistan](https://www.sbp.org.pk/)
-- [Pakistan Bureau of Statistics](https://www.pbs.gov.pk/)
+https://data.worldbank.org/
+
+Data availability varies by country, indicator, and year.
+Historical values may be revised by the original provider.
 
 ## Responsible AI
 
-Future AI-powered features will prioritize transparency, accuracy, reproducibility, and human verification. AI-generated interpretations should support economic research rather than replace independent critical thinking.
+Future AI integration will focus on explaining economic
+trends, supporting econometric analysis, and improving
+accessibility while prioritizing transparency, accuracy,
+and human verification.
 
-## Intended Audience
-
-- Economics students
-- Researchers and educators
-- Data science beginners
-- Econometrics learners
-- Policy analysis enthusiasts
-- Open-source contributors
+AI-assisted features are planned and are not yet implemented.
 
 ## Contributing
 
-EconPilot welcomes constructive feedback, feature suggestions, documentation improvements, and future code contributions.
+Contributions, feedback, bug reports, and feature suggestions
+are welcome.
 
-Ideas and suggestions can be submitted through GitHub Issues.
+Use GitHub Issues to report problems or suggest improvements.
 
-Detailed contribution guidelines will be added as the project develops.
+## Development Status
 
-## Project Status
+EconPilot is an early-stage educational project.
+Its first functional dashboard has been deployed and
+manually tested by the maintainer.
 
-EconPilot is currently in its initial development stage. The features described above represent the planned roadmap, not completed functionality.
-
-Installation and usage instructions will be published once the first functional version is available.
+The project is not intended to provide financial advice
+or replace professional economic research.
 
 ## License
 
@@ -104,8 +148,10 @@ This project is licensed under the MIT License.
 
 ## Maintainer
 
-Developed by an economics undergraduate interested in artificial intelligence, econometrics, data analytics, and open-source development.
+Developed by an economics undergraduate interested in
+econometrics, artificial intelligence, data analytics,
+and open-source software.
 
 ---
 
-Building accessible, reproducible, and AI-assisted economic research tools for everyone.
+Making economic research more accessible through open source.
