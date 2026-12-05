@@ -2,7 +2,7 @@
 # 📊 EconPilot
 
 ![Status](https://img.shields.io/badge/Status-Live-brightgreen)
-![Version](https://img.shields.io/badge/Version-0.1.0-blue)
+![Version](https://img.shields.io/badge/Version-0.2.0-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
@@ -32,17 +32,18 @@ economies and accessible economics education.
 
 ## Current Features
 
-- Live World Bank API integration
-- Support for 10 countries
-- GDP growth, inflation, and unemployment analysis
-- Historical data from 2000 to 2024, where available
-- Interactive country and indicator selection
-- Custom year range filtering
-- Automatic missing-value removal
-- Summary statistics
-- Economic trend visualization
-- Downloadable CSV datasets
-- Free publicly accessible web dashboard
+
+### Comparative Economics (v0.2.0)
+
+- Single-country and multi-country analysis modes
+- Simultaneous comparison of multiple economies
+- Comparative economic trend visualizations
+- Country-level descriptive statistics
+- Standard deviation and observation counts
+- Latest available economic observations
+- Combined CSV dataset exports
+- Individual country error handling
+
 
 ## Technology Stack
 
@@ -95,18 +96,44 @@ Launch the dashboard:
 
 ## Development Roadmap
 
-- [x] World Bank data integration
+
+## Development Roadmap
+
+### v0.1.0 — Initial Public Release
+
+- [x] World Bank API integration
 - [x] Economic data preprocessing
 - [x] Interactive dashboard
 - [x] Summary statistics
 - [x] CSV dataset export
 - [x] Public application deployment
-- [ ] Cross-country comparative analysis
-- [ ] Correlation and regression analysis
-- [ ] Python and R educational notebooks
+
+### v0.2.0 — Comparative Economics
+
+- [x] Multi-country selection
+- [x] Comparative economic visualization
+- [x] Country-level descriptive statistics
+- [x] Combined dataset exports
+- [x] Missing-data and API error handling
+- [x] Manual testing
+
+### v0.3.0 — Econometrics Lab
+
+- [ ] Correlation analysis
+- [ ] Ordinary Least Squares (OLS) regression
+- [ ] Regression coefficients and standard errors
+- [ ] R-squared and p-values
+- [ ] Regression scatter plots
+- [ ] Educational statistical interpretation
+
+### Future Development
+
 - [ ] AI-assisted economic interpretation
+- [ ] Python and R educational notebooks
 - [ ] Automated testing
 - [ ] Expanded country and indicator coverage
+- [ ] Improved research documentation
+
 
 ## Data Source
 
