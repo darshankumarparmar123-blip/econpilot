@@ -32,6 +32,25 @@ economies and accessible economics education.
 
 ## Current Features
 
+### Econometrics Lab (v0.3.0)
+
+- Interactive Ordinary Least Squares regression
+- Pearson correlation analysis
+- R-squared and adjusted R-squared
+- Regression coefficients and standard errors
+- Statistical significance testing
+- 95% confidence intervals
+- Scatter plots and fitted regression lines
+- Residual analysis
+- Rule-based educational interpretations
+- Downloadable regression datasets
+- Independent numerical validation using SciPy
+
+The Econometrics Lab is intended for introductory
+education and exploratory economic analysis.
+Regression results should not be interpreted as
+causal estimates without appropriate research design.
+
 
 ### Comparative Economics (v0.2.0)
 
