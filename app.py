@@ -241,7 +241,6 @@ st.markdown(
 "**EconPilot v0.2.0** | "    "Open-source economics and data science project"
 )
 
-Closes #1
 
 st.markdown(
     "[GitHub Repository]"
