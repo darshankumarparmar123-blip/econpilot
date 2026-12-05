@@ -7,7 +7,7 @@
 ![R](https://img.shields.io/badge/R-Planned-blue)
 ![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen)
 
-An open-source economic data analysis and educational toolkit designed to make economics, econometrics, and data science more accessible.
+An open-source economic data analysis and educational toolkit designed to make economics, econometrics, and data science more accessible..
 
 ## About the Project
 
